@@ -815,7 +815,7 @@ class StudentPortal {
     content.innerHTML = `
       <div class="printable-area" style="padding: 10px;">
         <div style="text-align: center; border-bottom: 2px solid var(--border-color); padding-bottom: 14px; margin-bottom: 18px;">
-          <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 8px;">
+          <div class="scorecard-header-row">
             <img src="assets/images/logo.png?v=6.1" alt="Saurya Logo" style="width: 72px; height: 72px; object-fit: contain; border-radius: 50%; box-shadow: 0 3px 10px rgba(0,0,0,0.15); flex-shrink: 0;" />
             <div style="flex: 1;">
               <div style="font-size: 0.72rem; color: #d97706; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase;">Rajeev Gandhi Computer Saksharta Mission (RGCSM)</div>
@@ -831,7 +831,7 @@ class StudentPortal {
           </div>
         </div>
 
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; font-size: 0.88rem; margin-bottom: 16px;">
+        <div class="scorecard-meta-grid">
           <div>Student Name: <strong>${student.name}</strong></div>
           <div>Student ID: <strong>${student.studentId}</strong></div>
           <div>Course: <strong>${student.courseName}</strong></div>

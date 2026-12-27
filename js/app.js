@@ -57,6 +57,23 @@ window.handleQuickSearch = function() {
   openCommandPalette(val || "");
 };
 
+window.sendInquiryToWhatsApp = function() {
+  const name = document.getElementById("contact-inq-name")?.value?.trim() || "";
+  const phone = document.getElementById("contact-inq-phone")?.value?.trim() || "";
+  const course = document.getElementById("contact-inq-course")?.value || "Computer Course";
+
+  const lines = [
+    "Hello Saurya Computer Education (RGCSM Khair),",
+    name ? `Name: ${name}` : null,
+    phone ? `Mobile: ${phone}` : null,
+    `Interested Program: ${course}`,
+    "Please share batch timings, fees, and admission details."
+  ].filter(Boolean);
+
+  const url = `https://wa.me/919568292060?text=${encodeURIComponent(lines.join("\n"))}`;
+  window.open(url, "_blank", "noopener,noreferrer");
+};
+
 /* ============================================================
    ENVIRONMENT SWITCHER (Public <-> Student Panel <-> Admin/Teacher)
 ============================================================ */
@@ -882,7 +899,7 @@ window.showToast = function(msg, type = "info") {
     font-size: 0.85rem;
     box-shadow: 0 8px 24px rgba(0,0,0,0.35);
     display: flex; align-items: center; gap: 10px;
-    min-width: 300px; max-width: 440px;
+    width: min(420px, calc(100vw - 24px));
     animation: slideIn 0.25s ease;
   `;
   toast.innerHTML = `

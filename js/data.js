@@ -23,7 +23,7 @@ const INITIAL_DATA = {
     phoneFormatted: "+91 99272 92060",
     altPhone: "9084767670",
     altPhoneFormatted: "+91 90847 67670",
-    whatsapp: "+919927292060",
+    whatsapp: "+919568292060",
     email: "Official.sauryacomputer@gmail.com",
     enquiryEmail: "Enquiry@sauryacomputer.com",
     admissionsEmail: "Enquiry@sauryacomputer.com",
@@ -733,7 +733,7 @@ const INITIAL_DATA = {
       password: "teacher123",
       email: "tally@sauryacomputer.edu",
       phone: "+91 90847 67670",
-      avatar: "assets/images/director.jpg"
+      avatar: "assets/images/director-navneet.jpg"
     },
     {
       id: "tea-03",
@@ -763,7 +763,7 @@ const INITIAL_DATA = {
       password: "admin123",
       email: "Official.sauryacomputer@gmail.com",
       phone: "+91 99272 92060",
-      avatar: "assets/images/director.jpg"
+      avatar: "assets/images/director-navneet.jpg"
     }
   ],
 
@@ -786,7 +786,7 @@ const INITIAL_DATA = {
       enrollmentDate: "2026-01-15",
       status: "active",
       password: "student123",
-      avatar: "assets/images/director.jpg",
+      avatar: "assets/images/director-navneet.jpg",
       fees: {
         totalPayable: 15000,
         amountPaid: 11000,

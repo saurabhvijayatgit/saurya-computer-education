@@ -97,10 +97,18 @@
 /* Admin Tab Content Panes */
 .admin-pane {
   display: none;
+  min-width: 0;
 }
 
 .admin-pane.active {
   display: block;
+}
+
+.admin-dash-subgrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--grid-gap, 20px);
+  margin-top: 20px;
 }
 
 /* KPI Metrics Row */
@@ -207,6 +215,7 @@
 }
 
 .table-search-input {
+  width: 100%;
   max-width: 320px;
 }
 
@@ -383,5 +392,51 @@
 
 [data-theme="dark"] .attendance-radio-item {
   color: #f8fafc;
+}
+
+/* ============================================================
+   ADMIN & TEACHER CONSOLE RESPONSIVE BREAKPOINTS
+   ============================================================ */
+@media (max-width: 900px) {
+  .admin-dash-subgrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .admin-wrapper {
+    padding: 18px 0 40px;
+  }
+  .table-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .table-search-input {
+    max-width: 100%;
+  }
+  .admin-tab-btn {
+    min-height: 40px;
+  }
+  .attendance-radio-group {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-header-strip {
+    padding: 12px 14px;
+  }
+  .kpi-val {
+    font-size: clamp(1.35rem, 5vw, 1.8rem);
+  }
+  .terminal-body {
+    padding: 12px;
+    font-size: 0.76rem;
+  }
+  .terminal-prompt-line {
+    padding: 8px 10px;
+    flex-wrap: wrap;
+  }
 }
 

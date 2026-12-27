@@ -7,7 +7,7 @@
 .mascot-container {
   position: relative;
   width: 100%;
-  max-width: 520px;
+  max-width: 640px;
   margin: 0 auto;
   display: flex;
   flex-direction: column;
@@ -17,6 +17,8 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
   background: var(--gov-navy);
   color: #ffffff;
   padding: 8px 14px;
@@ -99,12 +101,28 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
   margin-top: 10px;
   background: var(--bg-surface);
   border: 1px solid var(--border-color);
   padding: 8px 12px;
   border-radius: var(--radius-xs);
   font-size: 0.78rem;
+}
+
+@media (max-width: 480px) {
+  .mascot-stage {
+    padding: 10px;
+  }
+  .brand-visual-caption {
+    font-size: 0.7rem;
+    padding: 6px 10px;
+  }
+  .visual-action-btn {
+    width: 100%;
+    min-height: 36px;
+  }
 }
 
 .visual-action-btn {
